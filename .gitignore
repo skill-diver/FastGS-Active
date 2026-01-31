@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Outputs / logs
+output/
+logs/
+
+# Build artifacts
+build/
+**/build/
+*.so
+
+# Submodule build outputs
+submodules/simple-knn/build/
+submodules/simple-knn/simple_knn/*.so
+submodules/diff-gaussian-rasterization_fastgs/diff_gaussian_rasterization_fastgs/*.so
+submodules/fused-ssim/fused_ssim*.so
+
+# Misc
+*.log
